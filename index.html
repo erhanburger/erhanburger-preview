@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151412">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23C21F17'/%3E%3Cpath d='M8 12l16-4M8 18l16-4M8 24l16-4' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <!-- Fonts: Google Fonts for now; self-host Archivo and IBM Plex Mono before launch. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..900&family=IBM+Plex+Mono:wght@500;600&display=swap">
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./components.css">
+  <title>Er-Han Burger · Order for collection</title>
+  <meta name="description" content="Fresh, grilled, halal burgers, hot dogs and chicken shish at Brent South Shopping Park since 2013. Build your order and send it on WhatsApp for collection.">
+  <script src="./home.js" type="module"></script>
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="appbar">
+    <div class="wrap appbar-inner">
+      <a class="brand" href="./index.html" aria-label="Er-Han Burger, home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#C21F17"/><path d="M8 12l16-4M8 18l16-4M8 24l16-4" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <span class="brand-word">Er-Han <span>Burger</span></span>
+      </a>
+      <span class="status-pill" data-open-status>Opening hours</span>
+      <nav class="appbar-nav" aria-label="Main">
+        <a href="./index.html" data-nav="home">Home</a>
+        <a href="./menu.html" data-nav="menu">Menu</a>
+
+        <button type="button" class="appbar-basket" id="open-basket" data-open-basket>Basket <span class="appbar-total" data-basket-total>Empty</span><span class="count-badge" data-basket-count hidden>0</span></button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero hero--food" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <a class="hero-pass" href="./menu.html" aria-label="See the full menu">
+          <span class="pass-rail" aria-hidden="true"></span>
+          <img class="hero-food hero-food--main" src="./assets/products/burger-half.webp" alt="" width="800" height="800" fetchpriority="high">
+          <img class="hero-food hero-food--side" src="./assets/hotdog/card-hot-dog-with-cheese.webp" alt="" loading="eager">
+          <span class="hero-caption"><span>Burgers · Hot dogs · Chicken shish</span></span>
+        </a>
+        <div class="hero-copy">
+          <h1 class="display hero-title" id="hero-title">Grilled to order. <span>Ready to collect.</span></h1>
+          <p class="hero-facts">Halal · Fresh off the grill · Since 2013</p>
+          <p class="open-line" id="open-status">Checking opening hours…</p>
+          <a class="button hero-cta" id="start-order" href="./menu.html">Start your order</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="categories-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="display section-title" id="categories-title">Explore the menu</h2>
+          <a class="text-link" href="./menu.html">Full menu</a>
+        </div>
+        <ul class="category-cards" id="category-grid"></ul>
+      </div>
+    </section>
+
+    <section class="section section--well" aria-labelledby="deals-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="label">Main, chips and a drink</p>
+            <h2 class="display section-title" id="deals-title">Popular meal deals</h2>
+          </div>
+          <a class="text-link" href="./menu.html#meal-deals">All meal deals</a>
+        </div>
+        <ul class="deal-row" id="popular-deals"></ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="steps-title">
+      <div class="wrap split">
+        <div class="section-intro">
+          <p class="label">How ordering works</p>
+          <h2 class="display section-title" id="steps-title">Three lines. One ticket.</h2>
+          <p>No account and no app to download. Your order goes straight to the grill on WhatsApp.</p>
+        </div>
+        <ol class="steps">
+          <li><span class="step-no">01</span><div><h3>Build it</h3><p>Tap toppings and sauces. Every tap lands on your food and the price updates as you go.</p></div></li>
+          <li><span class="step-no">02</span><div><h3>Check your ticket</h3><p>Your basket prints as a kitchen ticket, exactly as it will be sent. Add your name and a note if you like.</p></div></li>
+          <li><span class="step-no">03</span><div><h3>Send it on WhatsApp</h3><p>The ticket is the message. We confirm your collection time on WhatsApp. Prefer to talk? Call <a class="phone-link" href="tel:07576113811">07576 113811</a>.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--well" aria-labelledby="about-title">
+      <div class="wrap split">
+        <div class="section-intro">
+          <p class="label">About us</p>
+          <h2 class="display section-title" id="about-title">Fresh, grilled, halal. Since 2013.</h2>
+          <ul class="stamps" aria-label="About us">
+            <li class="stamp">Halal</li>
+            <li class="stamp">Since 2013</li>
+            <li class="stamp">Brent South</li>
+          </ul>
+          <p>Burgers, hot dogs and chicken shish, grilled when your order comes in, at Brent South Shopping Park.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="visit-title">
+      <div class="wrap visit">
+        <div class="visit-card">
+          <p class="label">Collect from</p>
+          <h2 class="display section-title" id="visit-title">Brent South Shopping Park</h2>
+          <p id="visit-address">Brent South Shopping Park, London</p>
+          <p>Collection only. Order on WhatsApp or call us, and we confirm when it will be ready.</p>
+          <div class="visit-actions">
+            <a class="button button--ink" id="visit-map" target="_blank" rel="noopener" href="https://maps.app.goo.gl/PyK18iuU76q4QAqD8">Open in Google Maps</a>
+            <a class="button button--ghost phone-link" href="tel:07576113811">07576 113811</a>
+          </div>
+        </div>
+        <div class="visit-card">
+          <p class="label">Opening hours</p>
+          <ul class="hours" id="visit-hours"></ul>
+          <p class="status-pill" data-open-status>Opening hours</p>
+          <p class="visit-note">Allergies or dietary needs? Please call us before ordering.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="footer-word">Er-Han <span>Burger</span></p>
+      <p>Fresh, grilled, halal. Since 2013 at Brent South Shopping Park, London. Call <a class="phone-link" href="tel:07576113811">07576 113811</a>.</p>
+    </div>
+  </footer>
+  <nav class="tabbar" aria-label="Quick links">
+    <a href="./index.html" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-6 8 6v9h-5v-6H9v6H4z"/></svg>Home</a>
+    <a href="./menu.html" data-nav="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Menu</a>
+
+    <button type="button" class="tabbar-basket" data-open-basket>
+      <span class="tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21zM9 8h6M9 12h6"/></svg><span class="count-badge" data-basket-count hidden>0</span></span>
+      <span class="tabbar-basket-text">Basket<strong data-basket-total>Empty</strong></span>
+    </button>
+  </nav>
+  <dialog id="basket-dialog" class="basket-dialog" aria-labelledby="basket-heading"></dialog>
+</body>
+</html>
